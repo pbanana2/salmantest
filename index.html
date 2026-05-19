@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang = "sv">
+    <head>
+        <title>My site</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>te24</h1>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde, fugit voluptatem deserunt excepturi soluta esse iusto placeat earum tempore facere perferendis corporis voluptas optio debitis aspernatur consequatur rerum ullam repellendus. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus aut a eius officia, praesentium nemo facere vitae sed laborum hic porro sunt labore quas corrupti, explicabo sint impedit iure consequatur!
+        </p>
+
+        <table>
+            <tr>  
+                <td>purple</td>
+                <td>green</td>
+                <td>red</td>
+            </tr>
+            <tr>
+                <td>orane</td>
+                <td>yelo</td>
+                <td>blu</td>
+            </tr>
+            <tr>
+                <td>chocolt</td>
+                <td>cande</td>
+                <td>sugr</td>
+            </tr>
+        </table>
+
+        <ol>
+            <li>propan</li>
+            <li>su</li>
+            <li>b</li>
+            <li>jk</li>
+            <li>ddd</li>
+        </ol>
+
+        <ul>
+            <li>propan</li>
+            <li>su</li>
+            <li>b</li>
+            <li>jk</li>
+            <li>ddd</li>
+        </ul>
+        <img alt="picture" src="image.jpg">
+        <hr>
+        <img id="pic" src="bugs bunny.jpg" alt="">
+        <button onclick="document.getElementById('pic').src='giratina.webp'">giratina</button>
+        <button onclick="document.getElementById('pic').src='bugs bunny.jpg'">bugs bunny</button>
+        <button onclick="document.getElementById('pic').style.display='none'">delete</button>
+    
+        <hr>
+        <form name="forum" onsubmit="formValidation(event)">
+            name: <input type="text" name="name" id="">
+            b.day: <input type="date" name="birth day" id="">
+            password: <input type="password" name="pass" id="">
+            choice:
+            <select name="pokemon" id="">
+                <option value="pokemon1">pikachu</option>
+                <option value="pokemon2">eevee</option>
+                <option value="pokemon3">vibrava</option>
+            </select>
+            <input type="submit">
+        </form>
+
+        <script>
+            function formValidation(event) {
+                event.preventDefault();
+                console.log("Hej! Det funkar");
+            }
+        </script>
+    </body>
+    <!-- <script>
+        let namn = prompt("Vad heter du?");
+        alert("Välkommen " + namn);
+    </script> -->
+    <!-- tr*3>td*3 innebär tre tr med tre td vardera,
+    samma med ol>li*5, en ol med 5 li-->
+</html>

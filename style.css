@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    width: 80vw;
+    border: 1px solid black;
+    margin: auto;
+}
+h1, p, table, ul, ol, img{
+    width: 80vw;
+    margin: auto;
+    padding: 20px;
+}
+table, tr, td{
+    border: 1px solid salmon;
+}
+img{
+    width: 30%;
+    height: 30%;
+    display: block;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
